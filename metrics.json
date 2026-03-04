@@ -1,0 +1,76 @@
+{
+  "random_forest": {
+    "auc": 0.9585,
+    "precision": 0.9303,
+    "recall": 0.6762,
+    "f1": 0.7832,
+    "confusion_matrix": [
+      [
+        58550,
+        67
+      ],
+      [
+        428,
+        894
+      ]
+    ],
+    "feature_importances": {
+      "account_age_days": 0.20622378064920854,
+      "total_transactions_user": 0.02422569029799866,
+      "avg_amount_user": 0.041354100779507366,
+      "amount": 0.1281266234913219,
+      "promo_used": 0.00827163529701115,
+      "avs_match": 0.14076067164458303,
+      "cvv_result": 0.07849258763963089,
+      "three_ds_flag": 0.049065091206990055,
+      "shipping_distance_km": 0.21348591937463654,
+      "hour": 0.025665029200889006,
+      "channel": 0.03941358040886969,
+      "merchant_category": 0.01297955866394564,
+      "country": 0.016117733446097928,
+      "bin_country": 0.015817997899309773
+    },
+    "fpr": null,
+    "tpr": null
+  },
+  "logistic_regression": {
+    "auc": 0.9395,
+    "precision": 0.1515,
+    "recall": 0.8563,
+    "f1": 0.2575,
+    "confusion_matrix": [
+      [
+        52279,
+        6338
+      ],
+      [
+        190,
+        1132
+      ]
+    ]
+  },
+  "features": [
+    "account_age_days",
+    "total_transactions_user",
+    "avg_amount_user",
+    "amount",
+    "promo_used",
+    "avs_match",
+    "cvv_result",
+    "three_ds_flag",
+    "shipping_distance_km",
+    "hour",
+    "channel",
+    "merchant_category",
+    "country",
+    "bin_country"
+  ],
+  "cat_cols": [
+    "channel",
+    "merchant_category",
+    "country",
+    "bin_country"
+  ],
+  "test_size": 59939,
+  "train_size": 239756
+}
